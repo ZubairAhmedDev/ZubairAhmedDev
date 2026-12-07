@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130">
+<defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#203D46"/><stop offset=".48" stop-color="#111D30"/><stop offset="1" stop-color="#0B1220"/></linearGradient><linearGradient id="edge"><stop stop-color="#69DBB1" stop-opacity=".85"/><stop offset="1" stop-color="#60768B" stop-opacity=".25"/></linearGradient><clipPath id="clip"><rect x="2" y="2" width="896" height="126" rx="24"/></clipPath></defs>
+<rect x="2" y="2" width="896" height="126" rx="24" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+<g clip-path="url(#clip)"><circle cx="860" cy="-25" r="125" fill="#69DBB1" opacity=".09"/><path d="M0 0 H900 Q450.0 110 0 50Z" fill="#FFFFFF" opacity=".035"/></g>
+<rect x="24" y="24" width="5" height="34" rx="2.5" fill="#69DBB1"/>
+<text x="42" y="42" font-family="Arial, sans-serif" font-size="26" fill="#F2F7FC" font-weight="700">Let’s connect</text>
+<text x="42" y="68" font-family="Arial, sans-serif" font-size="13" fill="#69DBB1" font-weight="700">OPEN TO OPPORTUNITIES &amp; COLLABORATION</text>
+<text x="42" y="100" font-family="Arial, sans-serif" font-size="15" fill="#DCE8F3" font-weight="400">Applied AI • Software engineering • Intelligent research systems</text></svg>

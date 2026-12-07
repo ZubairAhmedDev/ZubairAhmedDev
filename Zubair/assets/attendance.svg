@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="205" viewBox="0 0 440 205">
+<defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#203D46"/><stop offset=".48" stop-color="#111D30"/><stop offset="1" stop-color="#0B1220"/></linearGradient><linearGradient id="edge"><stop stop-color="#69DBB1" stop-opacity=".85"/><stop offset="1" stop-color="#60768B" stop-opacity=".25"/></linearGradient><clipPath id="clip"><rect x="2" y="2" width="436" height="201" rx="24"/></clipPath></defs>
+<rect x="2" y="2" width="436" height="201" rx="24" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+<g clip-path="url(#clip)"><circle cx="400" cy="-25" r="125" fill="#69DBB1" opacity=".09"/><path d="M0 0 H440 Q220.0 110 0 50Z" fill="#FFFFFF" opacity=".035"/></g>
+<rect x="24" y="24" width="5" height="34" rx="2.5" fill="#69DBB1"/>
+<text x="42" y="42" font-family="Arial, sans-serif" font-size="26" fill="#F2F7FC" font-weight="700">Attendance Management</text>
+<text x="42" y="68" font-family="Arial, sans-serif" font-size="13" fill="#69DBB1" font-weight="700">IMPLEMENTED</text>
+<text x="42" y="100" font-family="Arial, sans-serif" font-size="15" fill="#DCE8F3" font-weight="400">Employee records and attendance</text><text x="42" y="125" font-family="Arial, sans-serif" font-size="15" fill="#DCE8F3" font-weight="400">Image-based employee verification</text><text x="42" y="150" font-family="Arial, sans-serif" font-size="15" fill="#DCE8F3" font-weight="400">Full-stack database integration</text><text x="42" y="175" font-family="Arial, sans-serif" font-size="15" fill="#DCE8F3" font-weight="400">ASP.NET MVC · Flask · MySQL</text></svg>
