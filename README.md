@@ -9,25 +9,25 @@
 [![GitHub](https://img.shields.io/badge/GitHub-142C30?style=flat&logo=github&logoColor=white)](https://github.com/ZubairAhmedDev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zubair-ahmed-642807246/)
 
 <p align="center">
-<img src="assets/about.svg" width="100%" alt="About me: FAU graduate student interested in AI, robotics, biomedical research and reporting automation." />
+<img src="Zubair/assets/about.svg" width="100%" alt="About me: FAU graduate student interested in AI, robotics, biomedical research and reporting automation." />
 </p>
 
 ## Featured projects
 
 <p align="center">
 <a href="https://github.com/ZubairAhmedDev/UMR-AI-Agent"><img src="assets/umr.svg" width="48%" alt="UMR AI Agent — IMPLEMENTED — Humanoid motion retargeting, Asset validation and execution planning, Simulation workflows and diagnostics, Python · FastAPI · Next.js" /></a>
-<img src="assets/spine.svg" width="48%" alt="Spine CT Analysis — ONGOING RESEARCH — Medical image processing, Bone density estimation, Computational biomechanics, Python · SimpleITK · NumPy" />
+<img src="Zubair/assets/spine.svg" width="48%" alt="Spine CT Analysis — ONGOING RESEARCH — Medical image processing, Bone density estimation, Computational biomechanics, Python · SimpleITK · NumPy" />
 </p>
 
 <p align="center">
-<img src="assets/scholar.svg" width="48%" alt="ScholarCloud — PLANNED PROJECT — Scientific literature discovery, AI-assisted research screening, Evidence organization, Python · LLMs · Cloud" />
-<img src="assets/attendance.svg" width="48%" alt="Attendance Management — IMPLEMENTED — Employee records and attendance, Image-based employee verification, Full-stack database integration, ASP.NET MVC · Flask · MySQL" />
+<img src="Zubair/assets/scholar.svg" width="48%" alt="ScholarCloud — PLANNED PROJECT — Scientific literature discovery, AI-assisted research screening, Evidence organization, Python · LLMs · Cloud" />
+<img src="Zubair/assets/attendance.svg" width="48%" alt="Attendance Management — IMPLEMENTED — Employee records and attendance, Image-based employee verification, Full-stack database integration, ASP.NET MVC · Flask · MySQL" />
 </p>
 
 [Explore UMR AI Agent →](https://github.com/ZubairAhmedDev/UMR-AI-Agent)
 
 <p align="center">
-<img src="assets/toolkit.svg" width="100%" alt="Technical toolkit: Python, C#, SQL, databases, FastAPI, Flask, Next.js, .NET, Docker, Git, scientific computing and analytics." />
+<img src="Zubair/assets/toolkit.svg" width="100%" alt="Technical toolkit: Python, C#, SQL, databases, FastAPI, Flask, Next.js, .NET, Docker, Git, scientific computing and analytics." />
 </p>
 
 ## Experience & background
@@ -61,7 +61,7 @@
 ## GitHub activity
 
 <p align="center">
-<img src="assets/header.svg" width="100%" alt="Zubair Ahmed — AI engineering, research and software" />
+<img src="Zubair/assets/header.svg" width="100%" alt="Zubair Ahmed — AI engineering, research and software" />
 </p>
 
 <p align="center">
@@ -71,25 +71,25 @@
 [![GitHub](https://img.shields.io/badge/GitHub-142C30?style=flat&logo=github&logoColor=white)](https://github.com/ZubairAhmedDev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zubair-ahmed-642807246/)
 
 <p align="center">
-<img src="assets/about.svg" width="100%" alt="About me: FAU graduate student interested in AI, robotics, biomedical research and reporting automation." />
+<img src="Zubair/assets/about.svg" width="100%" alt="About me: FAU graduate student interested in AI, robotics, biomedical research and reporting automation." />
 </p>
 
 ## Featured projects
 
 <p align="center">
 <a href="https://github.com/ZubairAhmedDev/UMR-AI-Agent"><img src="assets/umr.svg" width="48%" alt="UMR AI Agent — IMPLEMENTED — Humanoid motion retargeting, Asset validation and execution planning, Simulation workflows and diagnostics, Python · FastAPI · Next.js" /></a>
-<img src="assets/spine.svg" width="48%" alt="Spine CT Analysis — ONGOING RESEARCH — Medical image processing, Bone density estimation, Computational biomechanics, Python · SimpleITK · NumPy" />
+<img src="Zubair/assets/spine.svg" width="48%" alt="Spine CT Analysis — ONGOING RESEARCH — Medical image processing, Bone density estimation, Computational biomechanics, Python · SimpleITK · NumPy" />
 </p>
 
 <p align="center">
-<img src="assets/scholar.svg" width="48%" alt="ScholarCloud — PLANNED PROJECT — Scientific literature discovery, AI-assisted research screening, Evidence organization, Python · LLMs · Cloud" />
-<img src="assets/attendance.svg" width="48%" alt="Attendance Management — IMPLEMENTED — Employee records and attendance, Image-based employee verification, Full-stack database integration, ASP.NET MVC · Flask · MySQL" />
+<img src="Zubair/assets/scholar.svg" width="48%" alt="ScholarCloud — PLANNED PROJECT — Scientific literature discovery, AI-assisted research screening, Evidence organization, Python · LLMs · Cloud" />
+<img src="Zubair/assets/attendance.svg" width="48%" alt="Attendance Management — IMPLEMENTED — Employee records and attendance, Image-based employee verification, Full-stack database integration, ASP.NET MVC · Flask · MySQL" />
 </p>
 
 [Explore UMR AI Agent →](https://github.com/ZubairAhmedDev/UMR-AI-Agent)
 
 <p align="center">
-<img src="assets/toolkit.svg" width="100%" alt="Technical toolkit: Python, C#, SQL, databases, FastAPI, Flask, Next.js, .NET, Docker, Git, scientific computing and analytics." />
+<img src="Zubair/assets/toolkit.svg" width="100%" alt="Technical toolkit: Python, C#, SQL, databases, FastAPI, Flask, Next.js, .NET, Docker, Git, scientific computing and analytics." />
 </p>
 
 ## Experience & background
@@ -140,11 +140,11 @@
 </details>
 
 <p align="center">
-<img src="assets/focus.svg" width="100%" alt="Current focus: AI, research, software engineering and cloud infrastructure." />
+<img src="Zubair/assets/focus.svg" width="100%" alt="Current focus: AI, research, software engineering and cloud infrastructure." />
 </p>
 
 <p align="center">
-<img src="assets/connect.svg" width="100%" alt="Connect on LinkedIn or GitHub." />
+<img src="Zubair/assets/connect.svg" width="100%" alt="Connect on LinkedIn or GitHub." />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-142C30?style=flat&logo=github&logoColor=white)](https://github.com/ZubairAhmedDev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zubair-ahmed-642807246/)
@@ -159,11 +159,11 @@
 </details>
 
 <p align="center">
-<img src="assets/focus.svg" width="100%" alt="Current focus: AI, research, software engineering and cloud infrastructure." />
+<img src="Zubair/assets/focus.svg" width="100%" alt="Current focus: AI, research, software engineering and cloud infrastructure." />
 </p>
 
 <p align="center">
-<img src="assets/connect.svg" width="100%" alt="Connect on LinkedIn or GitHub." />
+<img src="Zubair/assets/connect.svg" width="100%" alt="Connect on LinkedIn or GitHub." />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-142C30?style=flat&logo=github&logoColor=white)](https://github.com/ZubairAhmedDev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zubair-ahmed-642807246/)
