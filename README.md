@@ -51,12 +51,6 @@
 
 </details>
 
-<details>
-<summary><b>Awards & Recognition</b></summary>
-
-- Jeffrey Gabor Exemplary Employee Award — Florida Atlantic University
-
-</details>
 
 ## GitHub activity
 
@@ -113,12 +107,7 @@
 
 </details>
 
-<details>
-<summary><b>Awards & Recognition</b></summary>
 
-- Jeffrey Gabor Exemplary Employee Award — Florida Atlantic University
-
-</details>
 
 ## GitHub activity
 
