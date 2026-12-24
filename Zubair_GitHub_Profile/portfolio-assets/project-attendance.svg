@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img">
-<title>Attendance Management</title>
-    <rect x="1" y="1" width="1198" height="158" rx="8" fill="#111c28" stroke="#354756" stroke-width="2"/>
-    <rect x="1" y="1" width="5" height="158" rx="2" fill="#c5b6f1"/>
-    <path d="M868 22V138" stroke="#364957" stroke-width="1.2"/>
-    <text x="32" y="49" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#f3f7fa" >Attendance Management</text><text x="32" y="84" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#bdcbd5" >Employee records, attendance, and image-based verification.</text><text x="32" y="125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#c5b6f1" >ASP.NET MVC  /  Flask  /  MySQL</text><g transform="translate(895 18)" stroke-linejoin="round" stroke-linecap="round"><rect x="23" y="20" width="92" height="91" rx="6" fill="#1d303d" stroke="#c5b6f1"/><circle cx="69" cy="51" r="15" fill="none" stroke="#a7c7d4" stroke-width="2"/><path d="M44 92q25-33 50 0" fill="none" stroke="#a7c7d4" stroke-width="2"/><path d="M124 66h35m-7-6 7 6-7 6" fill="none" stroke="#c5b6f1" stroke-width="2"/><rect x="170" y="26" width="106" height="79" rx="5" fill="#20313c" stroke="#c5b6f1"/><path d="M182 45h82M182 63h82M182 81h82M218 44v47" stroke="#c5b6f1" stroke-opacity=".65"/></g>
-</svg>
